@@ -185,8 +185,8 @@
             <span class="when">2025 — <span class="pt">presente</span><span class="en">present</span></span>
             <h3>AI Solutions Specialist</h3>
             <p class="where">LNCC — Laboratório Nacional de Computação Científica</p>
-            <p class="pt">Pré-treino do zero do <strong>Manacá-1B</strong>, modelo de linguagem de 1,72 bilhão de parâmetros para o português do Brasil (cooperação com o NII/LLM-jp do Japão), e seu alinhamento nas duas gerações do Manacá-1B-Instruct: ajuste fino supervisionado, DPO e ajuste de segurança, com a recusa a pedidos nocivos indo de 0% a 97,2%.</p>
-            <p class="en">Pretrained <strong>Manacá-1B</strong> from scratch, a 1.72-billion-parameter language model for Brazilian Portuguese (in cooperation with Japan's NII/LLM-jp), and aligned it across two generations of Manacá-1B-Instruct: supervised fine-tuning, DPO and safety tuning, taking the refusal rate on harmful requests from 0% to 97.2%.</p>
+            <p class="pt">Pré-treino do zero do <strong>Manacá-1B</strong>, modelo de linguagem de 1,72 bilhão de parâmetros para o português do Brasil (cooperação com o NII/LLM-jp do Japão), e seu alinhamento nas duas gerações do Manacá-1B-Instruct: ajuste fino supervisionado, DPO e ajuste de segurança, com a recusa a pedidos nocivos indo de 0% a 97,2%. Em andamento: o Manacá-9B, com cerca de 9 bilhões de parâmetros.</p>
+            <p class="en">Pretrained <strong>Manacá-1B</strong> from scratch, a 1.72-billion-parameter language model for Brazilian Portuguese (in cooperation with Japan's NII/LLM-jp), and aligned it across two generations of Manacá-1B-Instruct: supervised fine-tuning, DPO and safety tuning, taking the refusal rate on harmful requests from 0% to 97.2%. In progress: Manacá-9B, with about 9 billion parameters.</p>
             <p class="pt">Arquitetura e implantação de sistemas baseados em LLM em ambientes HPC. Pipelines RAG multi-estágio (OCR, embeddings, FAISS, reranking, geração controlada), otimização de inferência e frameworks de avaliação de confiabilidade e qualidade de citação.</p>
             <p class="en">Architected and deployed large-scale LLM-based systems in HPC environments. Multi-stage RAG pipelines (OCR, embeddings, FAISS, reranking, controlled generation), inference optimization and evaluation frameworks for reliability, citation quality and evidence gating.</p>
           </li>
@@ -232,6 +232,15 @@
         <p class="muted section-hint pt">Clique em um artefato para ver os detalhes, os resultados e os links.</p>
         <p class="muted section-hint en">Click an artifact to see its details, results and links.</p>
         <div class="gallery">
+          <button class="tile reveal" type="button" data-open="art-manaca-9b" aria-haspopup="dialog">
+            <span class="tile-media dark"><img src="assets/artefatos/manaca-9b.png" alt="Botões de manacá ainda fechados" loading="lazy" /></span>
+            <span class="tile-body">
+              <span class="tile-meta"><span class="pt">Em andamento · Modelo de linguagem</span><span class="en">In progress · Language model</span></span>
+              <span class="tile-title">Manacá-9B <span class="badge"><span class="pt">em andamento</span><span class="en">in progress</span></span></span>
+              <span class="tile-desc"><span class="pt">A próxima geração do Manacá: um modelo com cerca de 9 bilhões de parâmetros para o português do Brasil.</span><span class="en">The next generation of Manacá: a model with about 9 billion parameters for Brazilian Portuguese.</span></span>
+              <span class="tile-more"><span class="pt">Ver detalhes</span><span class="en">See details</span> →</span>
+            </span>
+          </button>
           <button class="tile reveal" type="button" data-open="art-manaca-instruct" aria-haspopup="dialog">
             <span class="tile-media dark"><img src="assets/artefatos/manaca-instruct.png" alt="Flor púrpura do manacá" loading="lazy" /></span>
             <span class="tile-body">
@@ -261,6 +270,25 @@
           </button>
         </div>
 
+        <dialog class="art-dialog" id="art-manaca-9b" aria-labelledby="art-manaca-9b-t">
+          <button class="art-close" type="button" data-close aria-label="Fechar / Close">&times;</button>
+            <article class="artifact">
+              <figure class="artifact-media dark">
+                <img src="assets/artefatos/manaca-9b.png" alt="Ramo de manacá-da-serra com botões ainda fechados, em branco, lilás e púrpura" width="720" height="450" loading="lazy" />
+              </figure>
+              <div class="artifact-body">
+                <p class="artifact-meta">LNCC · <span class="pt">Projeto em andamento</span><span class="en">Ongoing project</span></p>
+                <h3 id="art-manaca-9b-t">Manacá-9B <span class="badge"><span class="pt">em andamento</span><span class="en">in progress</span></span></h3>
+                <p class="artifact-lead pt">A próxima geração da família Manacá: um modelo de linguagem com cerca de 9 bilhões de parâmetros para o português do Brasil, em desenvolvimento no LNCC.</p>
+                <p class="artifact-lead en">The next generation of the Manacá family: a language model with about 9 billion parameters for Brazilian Portuguese, under development at LNCC.</p>
+                <p class="pt">Se o Manacá-1B mostrou que é possível treinar e alinhar um modelo brasileiro de forma aberta e reprodutível, o Manacá-9B leva essa experiência a uma escala bem maior. Por enquanto os botões ainda estão fechados: modelo, código e resultados serão publicados aqui quando o projeto for lançado.</p>
+                <p class="en">If Manacá-1B showed that a Brazilian model can be trained and aligned openly and reproducibly, Manacá-9B takes that experience to a much larger scale. For now the buds are still closed: model, code and results will be published here when the project is released.</p>
+                <ul class="chips">
+                  <li><span class="pt">Modelos de linguagem</span><span class="en">LLM</span></li><li><span class="pt">Português do Brasil</span><span class="en">Brazilian Portuguese</span></li><li>HPC</li>
+                </ul>
+              </div>
+            </article>
+        </dialog>
         <dialog class="art-dialog" id="art-manaca-instruct" aria-labelledby="art-manaca-instruct-t">
           <button class="art-close" type="button" data-close aria-label="Fechar / Close">&times;</button>
             <article class="artifact">
