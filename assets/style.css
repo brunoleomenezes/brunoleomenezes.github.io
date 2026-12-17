@@ -472,3 +472,4 @@ html.modal-open { overflow: hidden; }
 .paper-links a:hover { color: var(--accent-2); }
 .paper p.pt, .paper p.en { display: block; }
 body.lang-en .paper p.pt, body:not(.lang-en) .paper p.en { display: none; }
+.paper-venue { white-space: nowrap; display: inline-block; background: var(--grad); color: #0b0f19; font-weight: 700; padding: 1px 8px; border-radius: 999px; }
