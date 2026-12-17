@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/style.css?v=6" />
+  <link rel="stylesheet" href="assets/style.css?v=7" />
 
   <!-- Dados estruturados: Person -->
   <script type="application/ld+json">
@@ -46,6 +46,24 @@
     ]
   }
   </script>
+  <!-- Dados estruturados: Livro -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Book",
+    "name": "A ginga dos números: inteligência artificial conta a conta",
+    "alternativeHeadline": "Do neurônio de 1943 aos modelos que agem e decidem",
+    "author": {"@type": "Person", "name": "Bruno Menezes", "url": "https://brunoleomenezes.github.io/"},
+    "inLanguage": "pt-BR",
+    "datePublished": "2026",
+    "isAccessibleForFree": true,
+    "publisher": {"@type": "Organization", "name": "Zenodo"},
+    "identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": "10.5281/zenodo.24277459"},
+    "url": "https://agingadosnumeros.github.io/",
+    "sameAs": "https://doi.org/10.5281/zenodo.24277459",
+    "image": "https://brunoleomenezes.github.io/assets/publicacoes/a-ginga-dos-numeros.jpg"
+  }
+  </script>
 </head>
 <body class="lang-pt">
   <a class="skip-link" href="#main"><span class="pt">Pular para o conteúdo</span><span class="en">Skip to content</span></a>
@@ -61,6 +79,7 @@
         <a href="#competencias"><span class="pt">Competências</span><span class="en">Skills</span></a>
         <a href="#experiencia"><span class="pt">Experiência</span><span class="en">Experience</span></a>
         <a href="#artefatos"><span class="pt">Artefatos</span><span class="en">Artifacts</span></a>
+        <a href="#publicacoes"><span class="pt">Publicações</span><span class="en">Publications</span></a>
         <a href="#formacao"><span class="pt">Formação</span><span class="en">Education</span></a>
         <a href="#contato"><span class="pt">Contato</span><span class="en">Contact</span></a>
       </nav>
@@ -81,6 +100,7 @@
     <section class="hero">
       <div class="container hero-grid">
         <div class="hero-text reveal">
+          <a class="announce" href="#publicacoes"><span class="announce-tag"><span class="pt">Novo livro</span><span class="en">New book</span></span><span class="pt"><em>A ginga dos números</em>, grátis</span><span class="en"><em>A ginga dos números</em>, free</span> <span aria-hidden="true">→</span></a>
           <p class="kicker">AI Engineer · GenAI &amp; LLM Systems</p>
           <h1>Bruno <span class="grad">Menezes</span></h1>
           <p class="hero-sub pt">Treino <strong>LLMs</strong> do zero, faço o alinhamento deles e coloco em produção sistemas com RAG, busca vetorial e inferência otimizada em HPC e nuvem.</p>
@@ -399,10 +419,43 @@
       </div>
     </section>
 
+    <!-- ===================== PUBLICAÇÕES ===================== -->
+    <section id="publicacoes" class="section">
+      <div class="container">
+        <p class="section-kicker">05 — <span class="pt">Publicações</span><span class="en">Publications</span></p>
+        <h2 class="section-title"><span class="pt">Livros</span><span class="en">Books</span></h2>
+        <article class="pub reveal" itemscope itemtype="https://schema.org/Book">
+          <a class="pub-cover" href="https://agingadosnumeros.github.io/" target="_blank" rel="noopener">
+            <img src="assets/publicacoes/a-ginga-dos-numeros.jpg" width="560" height="792" loading="lazy" alt="Capa do livro A ginga dos números: título em creme e dourado sobre azul-marinho, com faixas onduladas inspiradas no calçadão de Copacabana" itemprop="image" />
+          </a>
+          <div class="pub-body">
+            <p class="artifact-meta">2026 · <span class="pt">Livro-texto + livro de exercícios · acesso aberto</span><span class="en">Textbook + workbook · open access · in Portuguese</span></p>
+            <h3 itemprop="name"><em>A ginga dos números</em></h3>
+            <p class="pub-sub" itemprop="alternativeHeadline"><span class="pt">Inteligência artificial conta a conta: do neurônio de 1943 aos modelos que agem e decidem</span><span class="en">Artificial intelligence, one calculation at a time: from the 1943 neuron to models that act and decide</span></p>
+            <p class="pub-lead pt">Um modelo de linguagem só sabe fazer conta. O livro mostra qual conta, e faz cada uma delas à mão, com números pequenos o bastante para caber na calculadora, da história da IA ao K-means, à rede neural, à atenção do Transformer, ao treino de um assistente, aos agentes e à decisão calibrada.</p>
+            <p class="pub-lead en">A language model can only do arithmetic. This book shows which arithmetic, and works through every step by hand, with numbers small enough for a pocket calculator: from the history of AI to K-means, neural networks, Transformer attention, how an assistant is trained, agents and calibrated decisions.</p>
+            <p class="pt">Escrito a partir da sala de aula, para quem começa sem programação e sem matemática avançada. Acompanha um livro de exercícios e notebooks prontos para o Google Colab. Prefácio de Fabio Porto (LNCC).</p>
+            <p class="en">Written from the classroom for readers with no programming or advanced mathematics background. It comes with a workbook and ready-to-run Google Colab notebooks. Foreword by Fabio Porto (LNCC).</p>
+            <ul class="pub-facts">
+              <li><strong>9</strong> <span class="pt">capítulos</span><span class="en">chapters</span></li>
+              <li><strong>78</strong> <span class="pt">exemplos resolvidos</span><span class="en">worked examples</span></li>
+              <li><strong>8</strong> <span class="pt">listas + notebooks</span><span class="en">exercise sets + notebooks</span></li>
+            </ul>
+            <a class="pub-doi" href="https://doi.org/10.5281/zenodo.24277459" target="_blank" rel="noopener"><span>DOI</span><span itemprop="identifier">10.5281/zenodo.24277459</span></a>
+            <div class="artifact-links">
+              <a class="btn primary" href="https://agingadosnumeros.github.io/" target="_blank" rel="noopener" itemprop="url"><span class="pt">Conhecer o livro</span><span class="en">Explore the book</span></a>
+              <a class="btn ghost" href="https://doi.org/10.5281/zenodo.24277459" target="_blank" rel="noopener"><span class="pt">Baixar grátis (Zenodo)</span><span class="en">Free download (Zenodo)</span></a>
+              <a class="btn ghost" href="https://github.com/brunoleomenezes/ginga-dos-numeros" target="_blank" rel="noopener"><span class="pt">Notebooks (GitHub)</span><span class="en">Notebooks (GitHub)</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
     <!-- ===================== FORMAÇÃO & CERTIFICAÇÕES ===================== -->
     <section id="formacao" class="section alt">
       <div class="container">
-        <p class="section-kicker">05 — <span class="pt">Formação &amp; Certificações</span><span class="en">Education &amp; Certifications</span></p>
+        <p class="section-kicker">06 — <span class="pt">Formação &amp; Certificações</span><span class="en">Education &amp; Certifications</span></p>
         <h2 class="section-title"><span class="pt">Base acadêmica</span><span class="en">Academic foundation</span></h2>
         <div class="edu-grid">
           <div class="edu-col reveal">
@@ -440,7 +493,7 @@
     <section id="contato" class="section">
       <div class="container">
         <div class="contact-card reveal">
-          <p class="section-kicker">06 — <span class="pt">Contato</span><span class="en">Contact</span></p>
+          <p class="section-kicker">07 — <span class="pt">Contato</span><span class="en">Contact</span></p>
           <h2 class="section-title"><span class="pt">Vamos conversar</span><span class="en">Let's talk</span></h2>
           <p class="prose pt">Aberto a oportunidades e colaborações em IA generativa, sistemas LLM e engenharia de IA.</p>
           <p class="prose en">Open to opportunities and collaborations in generative AI, LLM systems and AI engineering.</p>
