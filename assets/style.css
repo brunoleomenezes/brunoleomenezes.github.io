@@ -452,3 +452,23 @@ html.modal-open { overflow: hidden; }
   .pub-cover { border-right: 0; border-bottom: 1px solid var(--border); }
   .pub-cover img { max-width: 200px; }
 }
+
+/* ---------- Publicações: artigos ---------- */
+.pub-head { margin: 52px 0 18px; }
+.papers { list-style: none; padding: 0; margin: 0; display: grid; gap: 16px; }
+.paper {
+  background: var(--card); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 22px 26px; transition: border-color .25s, box-shadow .25s;
+}
+.paper:hover { border-color: var(--accent); box-shadow: var(--shadow); }
+.paper-meta { font-family: var(--mono); font-size: .76rem; color: var(--accent-2); margin: 0 0 8px; }
+.paper-title { margin: 0 0 8px; font-size: 1.1rem; line-height: 1.4; letter-spacing: -.005em; }
+.paper-title a:hover { color: var(--accent-2); }
+.paper-authors { margin: 0 0 10px; font-size: .9rem; color: var(--muted); }
+.paper-authors strong { color: var(--text); font-weight: 600; }
+.paper-desc { margin: 0 0 14px; font-size: .93rem; color: var(--text-soft); }
+.paper-links { display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: .88rem; font-weight: 600; }
+.paper-links a { color: var(--accent); }
+.paper-links a:hover { color: var(--accent-2); }
+.paper p.pt, .paper p.en { display: block; }
+body.lang-en .paper p.pt, body:not(.lang-en) .paper p.en { display: none; }

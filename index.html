@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/style.css?v=7" />
+  <link rel="stylesheet" href="assets/style.css?v=8" />
 
   <!-- Dados estruturados: Person -->
   <script type="application/ld+json">
@@ -422,7 +422,7 @@
     <section id="publicacoes" class="section">
       <div class="container">
         <p class="section-kicker">05 — <span class="pt">Publicações</span><span class="en">Publications</span></p>
-        <h2 class="section-title"><span class="pt">Livros</span><span class="en">Books</span></h2>
+        <h2 class="section-title"><span class="pt">Livros e artigos</span><span class="en">Books and papers</span></h2>
         <article class="pub reveal" itemscope itemtype="https://schema.org/Book">
           <a class="pub-cover" href="https://agingadosnumeros.github.io/" target="_blank" rel="noopener">
             <img src="assets/publicacoes/a-ginga-dos-numeros.jpg" width="560" height="792" loading="lazy" alt="Capa do livro A ginga dos números: título em creme e dourado sobre azul-marinho, com faixas onduladas inspiradas no calçadão de Copacabana" itemprop="image" />
@@ -448,6 +448,36 @@
             </div>
           </div>
         </article>
+
+        <h3 class="colhead pub-head"><span class="pt">Artigos e preprints</span><span class="en">Papers and preprints</span></h3>
+        <ol class="papers">
+          <li class="paper reveal">
+            <p class="paper-meta">2026 · <span class="pt">Preprint</span><span class="en">Preprint</span> · arXiv:2610.20570 [cs.CL]</p>
+            <h4 class="paper-title"><a href="https://arxiv.org/abs/2610.20570" target="_blank" rel="noopener">Manacá-1B-Instruct-2: Reproducible Safety Alignment for a Native Brazilian-Portuguese LLM</a></h4>
+            <p class="paper-authors"><strong>Bruno Leonardo Santos Menezes</strong>, Carlos Leonardo Souza Cardoso, Fabio André Machado Porto</p>
+            <p class="paper-desc pt">Segunda geração do alinhamento do Manacá-1B: três tentativas de DPO com resultado negativo, um ajuste de segurança em três iterações e a comparação com quatro modelos brasileiros com testes estatísticos pareados.</p>
+            <p class="paper-desc en">Second generation of Manacá-1B alignment: three DPO attempts with negative results, a three-iteration safety fine-tuning and a comparison against four Brazilian models with paired statistical tests.</p>
+            <div class="paper-links">
+              <a href="https://arxiv.org/abs/2610.20570" target="_blank" rel="noopener">arXiv ↗</a>
+              <a href="https://arxiv.org/pdf/2610.20570" target="_blank" rel="noopener">PDF ↗</a>
+              <a href="https://github.com/Instituto-IA-LNCC/manaca-1b-instruct-2" target="_blank" rel="noopener"><span class="pt">Código</span><span class="en">Code</span> ↗</a>
+              <a href="https://huggingface.co/AIInstituteLNCC/manaca-1b-instruct-2" target="_blank" rel="noopener"><span class="pt">Modelo</span><span class="en">Model</span> ↗</a>
+            </div>
+          </li>
+          <li class="paper reveal">
+            <p class="paper-meta">2026 · <span class="pt">Preprint</span><span class="en">Preprint</span> · arXiv:2608.30114 [cs.CL]</p>
+            <h4 class="paper-title"><a href="https://arxiv.org/abs/2608.30114" target="_blank" rel="noopener">Manacá-1B: An Open, Reproducible Brazilian-Portuguese Language Model and a Tokenizer-Aware, Paired Evaluation</a></h4>
+            <p class="paper-authors"><strong>Bruno Leonardo Santos Menezes</strong>, Carlos Leonardo Souza Cardoso, Fabio Andre Machado Porto</p>
+            <p class="paper-desc pt">Modelo de 1,72 bilhão de parâmetros treinado do zero para o português do Brasil, com pipeline reprodutível, avaliação pareada contra nove modelos abertos e um achado sobre a conversão do tokenizador.</p>
+            <p class="paper-desc en">A 1.72-billion-parameter model trained from scratch for Brazilian Portuguese, with a reproducible pipeline, a paired evaluation against nine open models and a finding about tokenizer conversion.</p>
+            <div class="paper-links">
+              <a href="https://arxiv.org/abs/2608.30114" target="_blank" rel="noopener">arXiv ↗</a>
+              <a href="https://arxiv.org/pdf/2608.30114" target="_blank" rel="noopener">PDF ↗</a>
+              <a href="https://github.com/Instituto-IA-LNCC/manaca-1b-base" target="_blank" rel="noopener"><span class="pt">Código</span><span class="en">Code</span> ↗</a>
+              <a href="https://huggingface.co/AIInstituteLNCC/manaca-1b-base" target="_blank" rel="noopener"><span class="pt">Modelo</span><span class="en">Model</span> ↗</a>
+            </div>
+          </li>
+        </ol>
       </div>
     </section>
 
